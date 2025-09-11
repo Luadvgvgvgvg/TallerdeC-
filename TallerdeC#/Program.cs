@@ -39,7 +39,23 @@ namespace TallerdeC_
             Console.WriteLine("El producto es: "+ (producto+2));
             Console.WriteLine($"El producto de {a} * {b} = {producto}");
             //Detener pantalla para mostrar resultado
-            Console.ReadKey(); 
+            Console.ReadKey();
+
+            //Problema #2
+
+            //ENTRADAD DE DATOS
+
+            int q, e, resultado;
+
+            //DESARROLLO
+
+            Console.WriteLine("Ingresa tu primer numero");
+            q = int.Parse(Console.ReadLine());
+            Console.WriteLine("Ingresa el segundo numero");
+            e = int.Parse(Console.ReadLine());
+            resultado = q - e;
+            //Mostrar los resultados
+            Console.WriteLine($"El resultado es {resultado}");
 
 
         }
